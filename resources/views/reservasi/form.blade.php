@@ -294,8 +294,7 @@
                 <h3>Reservasi Berhasil!</h3>
                 <p>Pengajuan reservasi Anda telah berhasil dikirim dengan kode
                     <strong>{{ session('ticket_number') }}</strong>.</p>
-                <p>Silakan tunggu konfirmasi dari admin melalui <strong>WhatsApp</strong> atau <strong>email</strong>
-                    yang telah Anda daftarkan.</p>
+                <p>Silakan Cek Secara Berkala Tiket Reservasi di Kolom Pencarian</p>
                 <button id="success-modal-close" class="btn-close-modal">
                     Tutup
                 </button>

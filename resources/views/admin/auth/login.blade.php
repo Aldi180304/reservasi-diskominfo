@@ -28,7 +28,7 @@
                         </div>
 
                         <div class="heading">
-                            <h2>Welcome Back Admin</h2>
+                            <h2>Welcome Admin</h2>
                             <h6>Admin Panel Diskominfo</h6>
                         </div>
 

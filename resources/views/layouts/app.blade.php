@@ -47,7 +47,7 @@
                 <a href="#"><i class="fab fa-tiktok"></i></a>
                 <a href="#"><i class="fab fa-whatsapp"></i></a> -->
                 <div class="login">
-                    <a href="">LogIn</a>
+                    <a href="{{ url('admin/login') }}">LogIn</a>
                 </div>
             </div>
         </div>
@@ -69,7 +69,7 @@
                 <form method="GET" action="{{ route('search.ticket') }}" class="search-form" autocomplete="off"
                     target="_blank" onsubmit="return validateSearch()">
                     <input type="text" id="searchInput" name="q" value="{{ request('q') }}"
-                        placeholder="Cari nama atau no. HP..." class="search-input">
+                        placeholder="Cari Tiket (Nama Lengkap)" class="search-input">
                     <button type="submit" class="search-button">
                         Cari
                     </button>
